@@ -1,11 +1,5 @@
-Artemy Erkov. Backend engineer in Moscow.
+# Artemy Erkov
 
-I build backend services and internal tools in Python, Go and PostgreSQL. At my last two jobs I was the only backend developer, then the only developer.
+Flutter developer and mobile engineer based in Moscow. I build iOS and Android apps in Flutter and Dart, including speech games with offline progress. My backend experience with Python, Go, and PostgreSQL helps me connect mobile features to APIs, data, and CI.
 
-Things here you can read:
-
-  * [hotel-chaincode](https://github.com/milvalen/hotel-chaincode): room-booking smart contract for Hyperledger Fabric, in Go
-  * [file-transfer-prototype](https://github.com/milvalen/file-transfer-prototype): resumable file transfer in Go, verified with CRC32
-  * [legocy-co/frontend](https://github.com/legocy-co/frontend): React and TypeScript frontend of a LEGO marketplace, from my internship
-
-CV and work history: [artemy.erkov.ru](https://artemy.erkov.ru). Mail: artemyerkov@gmail.com
+[Portfolio and CV](https://artemy.erkov.ru) · [Email](mailto:artemyerkov@gmail.com)
